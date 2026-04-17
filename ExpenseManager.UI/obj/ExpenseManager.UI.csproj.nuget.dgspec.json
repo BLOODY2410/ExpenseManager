@@ -1,0 +1,291 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.UI\\ExpenseManager.UI.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Models\\ExpenseManager.Models.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Models\\ExpenseManager.Models.csproj",
+        "projectName": "ExpenseManager.Models",
+        "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Models\\ExpenseManager.Models.csproj",
+        "packagesPath": "C:\\Users\\dsadf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Models\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dsadf\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj": {
+                "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Services\\ExpenseManager.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Services\\ExpenseManager.Services.csproj",
+        "projectName": "ExpenseManager.Services",
+        "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Services\\ExpenseManager.Services.csproj",
+        "packagesPath": "C:\\Users\\dsadf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dsadf\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj": {
+                "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj",
+        "projectName": "ExpenseManager.Storage",
+        "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj",
+        "packagesPath": "C:\\Users\\dsadf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dsadf\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.UI\\ExpenseManager.UI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.UI\\ExpenseManager.UI.csproj",
+        "projectName": "ExpenseManager.UI",
+        "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.UI\\ExpenseManager.UI.csproj",
+        "packagesPath": "C:\\Users\\dsadf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.UI\\obj\\",
+        "projectStyle": "PackageReference",
+        "crossTargeting": true,
+        "configFilePaths": [
+          "C:\\Users\\dsadf\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows10.0.19041.0"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows10.0.19041": {
+            "targetAlias": "net8.0-windows10.0.19041.0",
+            "projectReferences": {
+              "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Models\\ExpenseManager.Models.csproj": {
+                "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Models\\ExpenseManager.Models.csproj"
+              },
+              "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Services\\ExpenseManager.Services.csproj": {
+                "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Services\\ExpenseManager.Services.csproj"
+              },
+              "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj": {
+                "projectPath": "C:\\Users\\dsadf\\RiderProjects\\lab 1.0\\ExpenseManager.Storage\\ExpenseManager.Storage.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows10.0.19041": {
+          "targetAlias": "net8.0-windows10.0.19041.0",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Debug": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.Maui.Controls": {
+              "target": "Package",
+              "version": "[8.0.100, )"
+            },
+            "Microsoft.Maui.Controls.Compatibility": {
+              "target": "Package",
+              "version": "[8.0.100, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.Windows.SDK.NET.Ref",
+              "version": "[10.0.19041.56, 10.0.19041.56]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.Windows.SDK.NET.Ref": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418\\RuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win10-x64": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ExpenseManager.UI.Pages.WalletDetailsPage"
+             xmlns:models="clr-namespace:ExpenseManager.Models;assembly=ExpenseManager.Models"
+             Title="Деталі гаманця">
+    <!--
+        Сторінка деталей гаманця.
+        Відображає інформацію про гаманець та список його транзакцій.
+        При кліку на транзакцію -> перехід на TransactionDetailsPage.
+    -->
+
+    <Grid RowDefinitions="Auto, Auto, *" Padding="16" RowSpacing="16">
+
+        <!-- Інформація про гаманець -->
+        <Border Grid.Row="0" Style="{StaticResource CardStyle}">
+            <VerticalStackLayout Spacing="8">
+                <Label x:Name="WalletNameLabel" Style="{StaticResource Headline}" />
+                <Label x:Name="WalletTypeLabel" TextColor="{StaticResource Gray500}" />
+                <Label x:Name="WalletBalanceLabel" Style="{StaticResource SubHeadline}" TextColor="{StaticResource Primary}" />
+                <Label x:Name="WalletCreatedLabel" TextColor="{StaticResource Gray400}" FontSize="12" />
+                <Label x:Name="WalletCountLabel"   TextColor="{StaticResource Gray400}" FontSize="12" />
+            </VerticalStackLayout>
+        </Border>
+
+        <!-- Заголовок транзакцій -->
+        <Label Grid.Row="1" 
+               Text="Транзакції" 
+               Style="{StaticResource SubHeadline}" />
+
+        <!-- Список транзакцій -->
+        <CollectionView Grid.Row="2"
+                        x:Name="TransactionsCollectionView"
+                        ItemsSource="{Binding Transactions}"
+                        SelectionMode="Single"
+                        SelectionChanged="OnTransactionSelected">
+            
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:TransactionViewModel">
+                    <Border Style="{StaticResource CardStyle}">
+                        <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto">
+                            <!-- Категорія -->
+                            <Label Grid.Row="0" Grid.Column="0"
+                                   Text="{Binding Data.Category}"
+                                   Style="{StaticResource SubHeadline}"
+                                   VerticalOptions="Center" />
+                            
+                            <!-- Дата -->
+                            <Label Grid.Row="1" Grid.Column="0"
+                                   Text="{Binding Data.OccurredAt, StringFormat='{0:dd.MM.yyyy HH:mm}'}"
+                                   TextColor="{StaticResource Gray500}"
+                                   FontSize="12"
+                                   VerticalOptions="Center" />
+                            
+                            <!-- Сума з кольором -->
+                            <Label Grid.Row="0" Grid.RowSpan="2" Grid.Column="1"
+                                   Text="{Binding FormattedAmount}"
+                                   Style="{StaticResource SubHeadline}"
+                                   HorizontalOptions="End"
+                                   TextColor="{Binding IsIncome, Converter={StaticResource BoolToColorConverter}}" />
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+            
+            <!-- Повідомлення, якщо немає транзакцій -->
+            <CollectionView.EmptyView>
+                <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                    <Label Text="Немає транзакцій" 
+                           TextColor="{StaticResource Gray400}"
+                           FontSize="16" />
+                </StackLayout>
+            </CollectionView.EmptyView>
+        </CollectionView>
+    </Grid>
+</ContentPage>

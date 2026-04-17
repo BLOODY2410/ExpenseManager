@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ExpenseManager.Models/1.0.0": {
+        "dependencies": {
+          "ExpenseManager.Storage": "1.0.0"
+        },
+        "runtime": {
+          "ExpenseManager.Models.dll": {}
+        }
+      },
+      "ExpenseManager.Storage/1.0.0": {
+        "runtime": {
+          "ExpenseManager.Storage.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExpenseManager.Models/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ExpenseManager.Storage/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

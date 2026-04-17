@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExpenseManager.Storage")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85d0e2001ebe383028c88c53b8b13dc64ab05606")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExpenseManager.Storage")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExpenseManager.Storage")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

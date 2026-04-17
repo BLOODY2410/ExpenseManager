@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="ExpenseManager.UI.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:pages="clr-namespace:ExpenseManager.UI.Pages"
+    Shell.FlyoutBehavior="Disabled"
+    Title="Expense Manager">
+
+    <ShellContent
+        ContentTemplate="{DataTemplate pages:WalletsPage}"
+        Route="WalletsPage" />
+
+</Shell>

@@ -1,0 +1,16 @@
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\bin\Debug\net8.0\ExpenseManager.Models.deps.json
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\bin\Debug\net8.0\ExpenseManager.Models.dll
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\bin\Debug\net8.0\ExpenseManager.Models.pdb
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\bin\Debug\net8.0\ExpenseManager.Storage.dll
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\bin\Debug\net8.0\ExpenseManager.Storage.pdb
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseManager.Models.csproj.AssemblyReference.cache
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseManager.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseManager.Models.AssemblyInfoInputs.cache
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseManager.Models.AssemblyInfo.cs
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseManager.Models.csproj.CoreCompileInputs.cache
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseManager.Models.sourcelink.json
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseM.0475D012.Up2Date
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseManager.Models.dll
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\refint\ExpenseManager.Models.dll
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ExpenseManager.Models.pdb
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Models\obj\Debug\net8.0\ref\ExpenseManager.Models.dll

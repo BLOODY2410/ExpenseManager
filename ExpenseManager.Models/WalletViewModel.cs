@@ -20,6 +20,20 @@ namespace ExpenseManager.Models
         // Обчислювані поля
         public decimal Balance => Transactions.Sum(t => t.Data.Amount);
         public int TransactionsCount => Transactions.Count;
+        public string FormattedBalance => $"{Balance:0.00} {Data.CurrencyCode}";
+
+        /// <summary>
+        /// Локалізована назва типу гаманця для відображення в UI.
+        /// </summary>
+        public string FormattedType => Data.Type switch
+        {
+            Storage.WalletType.Cash       => "Готівка",
+            Storage.WalletType.DebitCard  => "Дебетова картка",
+            Storage.WalletType.Savings    => "Накопичувальний",
+            Storage.WalletType.Crypto     => "Крипто",
+            Storage.WalletType.Business   => "Бізнес",
+            _                             => Data.Type.ToString()
+        };
 
         public string ToShortString()
         {

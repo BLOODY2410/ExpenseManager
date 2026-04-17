@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ExpenseManager.ConsoleApp/1.0.0": {
+        "dependencies": {
+          "ExpenseManager.Models": "1.0.0",
+          "ExpenseManager.Services": "1.0.0",
+          "ExpenseManager.Storage": "1.0.0"
+        },
+        "runtime": {
+          "ExpenseManager.ConsoleApp.dll": {}
+        }
+      },
+      "ExpenseManager.Models/1.0.0": {
+        "dependencies": {
+          "ExpenseManager.Storage": "1.0.0"
+        },
+        "runtime": {
+          "ExpenseManager.Models.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ExpenseManager.Services/1.0.0": {
+        "dependencies": {
+          "ExpenseManager.Storage": "1.0.0"
+        },
+        "runtime": {
+          "ExpenseManager.Services.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ExpenseManager.Storage/1.0.0": {
+        "runtime": {
+          "ExpenseManager.Storage.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExpenseManager.ConsoleApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ExpenseManager.Models/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ExpenseManager.Services/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ExpenseManager.Storage/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

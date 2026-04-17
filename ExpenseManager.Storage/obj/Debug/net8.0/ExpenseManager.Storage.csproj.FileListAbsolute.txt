@@ -1,0 +1,12 @@
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\bin\Debug\net8.0\ExpenseManager.Storage.deps.json
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\bin\Debug\net8.0\ExpenseManager.Storage.dll
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\bin\Debug\net8.0\ExpenseManager.Storage.pdb
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\ExpenseManager.Storage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\ExpenseManager.Storage.AssemblyInfoInputs.cache
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\ExpenseManager.Storage.AssemblyInfo.cs
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\ExpenseManager.Storage.csproj.CoreCompileInputs.cache
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\ExpenseManager.Storage.sourcelink.json
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\ExpenseManager.Storage.dll
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\refint\ExpenseManager.Storage.dll
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\ExpenseManager.Storage.pdb
+C:\Users\dsadf\RiderProjects\lab 1.0\ExpenseManager.Storage\obj\Debug\net8.0\ref\ExpenseManager.Storage.dll
