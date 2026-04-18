@@ -1,8 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<!-- Тільки Windows (Android вимагає Android SDK) -->
-		<TargetFrameworks>net8.0-windows10.0.19041.0</TargetFrameworks>
+		<!-- Supported OS's -->
+		<TargetFrameworks>net8.0-android;net8.0-windows10.0.19041.0</TargetFrameworks>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">21.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</SupportedOSPlatformVersion>
+		<TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</TargetPlatformMinVersion>
+
+		<!-- General Properties -->
 		<OutputType>Exe</OutputType>
 		<RootNamespace>ExpenseManager.UI</RootNamespace>
 		<UseMaui>true</UseMaui>
@@ -12,53 +17,48 @@
 
 		<!-- Display name -->
 		<ApplicationTitle>Expense Manager</ApplicationTitle>
-
 		<!-- App Identifier -->
-		<ApplicationId>com.ExpenseManager.UI</ApplicationId>
-
+		<ApplicationId>com.expensemanager.ui</ApplicationId>
 		<!-- Versions -->
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
 		<ApplicationVersion>1</ApplicationVersion>
 
-		<!-- Вимкнути MSIX пакування -->
-		<WindowsPackageType>None</WindowsPackageType>
+		<!-- Android Settings -->
+		<AndroidSdkDirectory>D:\emula</AndroidSdkDirectory>
 
-		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</SupportedOSPlatformVersion>
-		<TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</TargetPlatformMinVersion>
+		<!-- Windows Settings -->
+		<WindowsPackageType>None</WindowsPackageType>
 	</PropertyGroup>
 
 	<ItemGroup>
 		<!-- App Icon -->
 		<MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\appiconfg.svg" Color="#512BD4" />
-
 		<!-- Splash Screen -->
 		<MauiSplashScreen Include="Resources\Splash\splash.svg" Color="#512BD4" BaseSize="128,128" />
-
 		<!-- Images -->
 		<MauiImage Include="Resources\Images\*" />
 		<MauiImage Update="Resources\Images\dotnet_bot.svg" BaseSize="168,208" />
-
 		<!-- Custom Fonts -->
 		<MauiFont Include="Resources\Fonts\*" />
-
 		<!-- Raw Assets (also remove the "Resources\Raw" prefix) -->
 		<MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
 	</ItemGroup>
 
-	<!-- Виключити Program.cs - використовується Platforms/Windows/App.xaml.cs -->
+	<!-- This removes the default Program.cs, which we don't need in MAUI -->
 	<ItemGroup>
 		<Compile Remove="Program.cs" />
 	</ItemGroup>
 
 	<ItemGroup>
+		<!-- NuGet Packages -->
 		<PackageReference Include="Microsoft.Maui.Controls" Version="8.0.100" />
 		<PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="8.0.100" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="8.0.1" />
+		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\ExpenseManager.Storage\ExpenseManager.Storage.csproj" />
-		<ProjectReference Include="..\ExpenseManager.Models\ExpenseManager.Models.csproj" />
+		<!-- Project References -->
 		<ProjectReference Include="..\ExpenseManager.Services\ExpenseManager.Services.csproj" />
 	</ItemGroup>
 
