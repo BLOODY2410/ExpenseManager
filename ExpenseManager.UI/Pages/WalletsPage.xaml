@@ -4,55 +4,68 @@
              x:Class="ExpenseManager.UI.Pages.WalletsPage"
              xmlns:viewmodels="clr-namespace:ExpenseManager.UI.ViewModels"
              xmlns:dtos="clr-namespace:ExpenseManager.Services.DTOs;assembly=ExpenseManager.Services"
+             x:DataType="viewmodels:WalletsViewModel"
              Title="Гаманці">
     
-    <Grid RowDefinitions="Auto, *" Padding="16">
-        
-        <Label Grid.Row="0" 
-               Text="Ваші гаманці" 
-               Style="{StaticResource Headline}"
-               Margin="0,0,0,16" />
+    <Grid>
+        <!-- Main Content -->
+        <Grid RowDefinitions="Auto, Auto, Auto, *" Padding="20" MaximumWidthRequest="800" HorizontalOptions="Center">
+            
+            <Label Grid.Row="0" 
+                   Text="Ваші гаманці" 
+                   Style="{StaticResource Headline}"
+                   Margin="0,0,0,16" />
 
-        <CollectionView Grid.Row="1"
-                        x:Name="WalletsCollectionView"
-                        ItemsSource="{Binding Wallets}"
-                        SelectionMode="Single"
-                        SelectedItem="{Binding SelectedWallet, Mode=TwoWay}"
-                        SelectionChangedCommand="{Binding WalletSelectedCommand}"
-                        SelectionChangedCommandParameter="{Binding Source={RelativeSource Self}, Path=SelectedItem}">
-            
-            <CollectionView.ItemTemplate>
-                <DataTemplate x:DataType="dtos:WalletListDto">
-                    <Border Style="{StaticResource CardStyle}">
-                        <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto">
-                            <Label Grid.Row="0" Grid.Column="0"
-                                   Text="{Binding Name}"
-                                   Style="{StaticResource SubHeadline}"
-                                   VerticalOptions="Center" />
-                            
-                            <Label Grid.Row="1" Grid.Column="0"
-                                   Text="{Binding Type}"
-                                   TextColor="{StaticResource Gray500}"
-                                   FontSize="12"
-                                   VerticalOptions="Center" />
-                            
-                            <Label Grid.Row="0" Grid.RowSpan="2" Grid.Column="1"
-                                   Text="{Binding FormattedBalance}"
-                                   Style="{StaticResource SubHeadline}"
-                                   HorizontalOptions="End"
-                                   TextColor="{StaticResource Primary}" />
-                        </Grid>
-                    </Border>
-                </DataTemplate>
-            </CollectionView.ItemTemplate>
-            
-            <CollectionView.EmptyView>
-                <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
-                    <Label Text="Немає гаманців" 
-                           TextColor="{StaticResource Gray400}"
-                           FontSize="16" />
-                </StackLayout>
-            </CollectionView.EmptyView>
-        </CollectionView>
+            <!-- Пошук та сортування -->
+            <Grid Grid.Row="1" ColumnDefinitions="*, Auto" ColumnSpacing="10" Margin="0,0,0,16">
+                <SearchBar Grid.Column="0" Placeholder="Пошук..." Text="{Binding SearchQuery}" BackgroundColor="Transparent" />
+                <Picker Grid.Column="1" 
+                        ItemsSource="{Binding SortOptions}" 
+                        SelectedItem="{Binding SelectedSort}" 
+                        WidthRequest="160" />
+            </Grid>
+
+            <Button Grid.Row="2" 
+                    Text="+ Додати гаманець" 
+                    Command="{Binding GoToAddWalletCommand}" 
+                    Margin="0,0,0,16" 
+                    CornerRadius="8" />
+
+            <CollectionView Grid.Row="3"
+                            ItemsSource="{Binding Wallets}"
+                            SelectionMode="Single"
+                            SelectedItem="{Binding SelectedWallet, Mode=TwoWay}"
+                            SelectionChangedCommand="{Binding WalletSelectedCommand}"
+                            SelectionChangedCommandParameter="{Binding Source={RelativeSource Self}, Path=SelectedItem}">
+                
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="dtos:WalletListDto">
+                        <Border Style="{StaticResource CardStyle}" Stroke="{AppThemeBinding Light=#E0E0E0, Dark=#444444}" StrokeThickness="1" StrokeShape="RoundRectangle 12" Margin="4,4,4,8" Padding="16">
+                            <Border.Shadow>
+                                <Shadow Brush="Black" Offset="0,2" Radius="6" Opacity="0.05" />
+                            </Border.Shadow>
+                            <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="15">
+                                <Label Grid.Row="0" Grid.Column="0" Text="{Binding Name}" Style="{StaticResource SubHeadline}" VerticalOptions="Center" />
+                                <Label Grid.Row="1" Grid.Column="0" Text="{Binding Type}" TextColor="{StaticResource Gray500}" FontSize="12" VerticalOptions="Center" />
+                                <Label Grid.Row="0" Grid.RowSpan="2" Grid.Column="1" Text="{Binding FormattedBalance}" Style="{StaticResource SubHeadline}" HorizontalOptions="End" TextColor="{StaticResource Primary}" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+                
+                <CollectionView.EmptyView>
+                    <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Label Text="Немає гаманців" TextColor="{StaticResource Gray400}" FontSize="16" />
+                    </StackLayout>
+                </CollectionView.EmptyView>
+            </CollectionView>
+        </Grid>
+
+        <!-- Loading Indicator -->
+        <ActivityIndicator IsRunning="{Binding IsBusy}"
+                             IsVisible="{Binding IsBusy}"
+                             HorizontalOptions="Center"
+                             VerticalOptions="Center"
+                             Color="{StaticResource Primary}" />
     </Grid>
 </ContentPage>

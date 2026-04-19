@@ -1,28 +1,22 @@
-﻿using System;
+﻿﻿﻿﻿using System;
+using SQLite;
 
-namespace ExpenseManager.Storage
+namespace ExpenseManager.Storage.Models
 {
+    [Table("wallets")]
     public class WalletData
     {
-        public Guid Id { get; init; }
-        public string Name { get; set; }
-        public WalletType Type { get; set; }
-        public string CurrencyCode { get; set; }
-        public DateTime CreatedAt { get; set; }
-        
-        public WalletData()
-        {
-            Id = Guid.NewGuid();
-            CreatedAt = DateTime.Now;
-            Name = string.Empty;
-            CurrencyCode = "UAH";
-        }
+        [PrimaryKey, AutoIncrement]
+        public int Id { get; set; }
 
-        public WalletData(string name, WalletType type, string currencyCode) : this()
-        {
-            Name = name;
-            Type = type;
-            CurrencyCode = currencyCode;
-        }
+        [Indexed, NotNull]
+        public Guid Guid { get; set; }
+
+        [NotNull]
+        public string Name { get; set; } = string.Empty;
+        [NotNull]
+        public WalletType Type { get; set; }
+        [NotNull]
+        public DateTime CreatedAt { get; set; }
     }
 }

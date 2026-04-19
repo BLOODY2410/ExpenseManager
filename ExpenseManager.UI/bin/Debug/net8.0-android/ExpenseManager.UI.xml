@@ -4,7 +4,134 @@
         <name>ExpenseManager.UI</name>
     </assembly>
     <members>
+        <member name="T:ExpenseManager.UI.ViewModels.AddTransactionViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.WalletId">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.AddTransactionViewModel._walletId"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.Amount">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.AddTransactionViewModel._amount"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.Note">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.AddTransactionViewModel._note"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.IsIncome">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.AddTransactionViewModel._isIncome"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.SelectedCategory">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.AddTransactionViewModel._selectedCategory"/>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.AddTransactionViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.AddTransactionViewModel.SaveAsync"/>.</summary>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.AddTransactionViewModel.cancelCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.CancelCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddTransactionViewModel.CancelCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.AddTransactionViewModel.CancelAsync"/>.</summary>
+        </member>
+        <member name="T:ExpenseManager.UI.ViewModels.AddWalletViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddWalletViewModel.Name">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.AddWalletViewModel._name"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddWalletViewModel.SelectedType">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.AddWalletViewModel._selectedType"/>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.AddWalletViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.AddWalletViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddWalletViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.AddWalletViewModel.SaveAsync"/>.</summary>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.AddWalletViewModel.cancelCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.AddWalletViewModel.CancelCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.AddWalletViewModel.CancelCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.AddWalletViewModel.CancelAsync"/>.</summary>
+        </member>
+        <member name="T:ExpenseManager.UI.ViewModels.EditTransactionViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.TransactionId">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.EditTransactionViewModel._transactionId"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.Amount">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.EditTransactionViewModel._amount"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.Note">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.EditTransactionViewModel._note"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.IsIncome">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.EditTransactionViewModel._isIncome"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.SelectedCategory">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.EditTransactionViewModel._selectedCategory"/>
+        </member>
+        <member name="M:ExpenseManager.UI.ViewModels.EditTransactionViewModel.OnTransactionIdChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.TransactionId"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.TransactionId"/> is changed.</remarks>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.EditTransactionViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.EditTransactionViewModel.SaveAsync"/>.</summary>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.EditTransactionViewModel.cancelCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.CancelCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditTransactionViewModel.CancelCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.EditTransactionViewModel.CancelAsync"/>.</summary>
+        </member>
+        <member name="T:ExpenseManager.UI.ViewModels.EditWalletViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.WalletId">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.EditWalletViewModel._walletId"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.Name">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.EditWalletViewModel._name"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.SelectedType">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.EditWalletViewModel._selectedType"/>
+        </member>
+        <member name="M:ExpenseManager.UI.ViewModels.EditWalletViewModel.OnWalletIdChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.WalletId"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.WalletId"/> is changed.</remarks>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.EditWalletViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.EditWalletViewModel.SaveAsync"/>.</summary>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.EditWalletViewModel.cancelCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.CancelCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.EditWalletViewModel.CancelCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.EditWalletViewModel.CancelAsync"/>.</summary>
+        </member>
         <member name="T:ExpenseManager.UI.ViewModels.WalletDetailsViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
             <inheritdoc/>
             <inheritdoc/>
         </member>
@@ -14,24 +141,44 @@
         <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.Wallet">
             <inheritdoc cref="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel._wallet"/>
         </member>
-        <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.Transactions">
-            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel._transactions"/>
-        </member>
         <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.SelectedTransaction">
             <inheritdoc cref="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel._selectedTransaction"/>
         </member>
-        <member name="M:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.OnWalletIdChanged(System.String)">
-            <summary>Executes the logic for when <see cref="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.WalletId"/> just changed.</summary>
-            <param name="value">The new property value that was set.</param>
-            <remarks>This method is invoked right after the value of <see cref="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.WalletId"/> is changed.</remarks>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.IsBusy">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel._isBusy"/>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.loadWalletDataCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.LoadWalletDataCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.LoadWalletDataCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.LoadWalletDataAsync"/>.</summary>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.goToAddTransactionCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.GoToAddTransactionCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.GoToAddTransactionCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.GoToAddTransactionAsync"/>.</summary>
         </member>
         <member name="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.transactionSelectedCommand">
             <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.TransactionSelectedCommand"/>.</summary>
         </member>
         <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.TransactionSelectedCommand">
-            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.TransactionSelected(ExpenseManager.Services.DTOs.TransactionListDto)"/>.</summary>
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.TransactionSelected(System.Object)"/>.</summary>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.deleteWalletCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.DeleteWalletCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.DeleteWalletCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.DeleteWalletAsync"/>.</summary>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.editWalletCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.EditWalletCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.EditWalletCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletDetailsViewModel.EditWalletAsync"/>.</summary>
         </member>
         <member name="T:ExpenseManager.UI.ViewModels.WalletsViewModel">
+            <inheritdoc/>
             <inheritdoc/>
             <inheritdoc/>
             <inheritdoc/>
@@ -42,11 +189,30 @@
         <member name="P:ExpenseManager.UI.ViewModels.WalletsViewModel.SelectedWallet">
             <inheritdoc cref="F:ExpenseManager.UI.ViewModels.WalletsViewModel._selectedWallet"/>
         </member>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletsViewModel.IsBusy">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.WalletsViewModel._isBusy"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletsViewModel.SearchQuery">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.WalletsViewModel._searchQuery"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletsViewModel.SelectedSort">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.WalletsViewModel._selectedSort"/>
+        </member>
+        <member name="M:ExpenseManager.UI.ViewModels.WalletsViewModel.OnSearchQueryChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:ExpenseManager.UI.ViewModels.WalletsViewModel.SearchQuery"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:ExpenseManager.UI.ViewModels.WalletsViewModel.SearchQuery"/> is changed.</remarks>
+        </member>
+        <member name="M:ExpenseManager.UI.ViewModels.WalletsViewModel.OnSelectedSortChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:ExpenseManager.UI.ViewModels.WalletsViewModel.SelectedSort"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:ExpenseManager.UI.ViewModels.WalletsViewModel.SelectedSort"/> is changed.</remarks>
+        </member>
         <member name="F:ExpenseManager.UI.ViewModels.WalletsViewModel.loadWalletsCommand">
             <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.WalletsViewModel.LoadWalletsCommand"/>.</summary>
         </member>
         <member name="P:ExpenseManager.UI.ViewModels.WalletsViewModel.LoadWalletsCommand">
-            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletsViewModel.LoadWallets"/>.</summary>
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletsViewModel.LoadWalletsAsync"/>.</summary>
         </member>
         <member name="F:ExpenseManager.UI.ViewModels.WalletsViewModel.walletSelectedCommand">
             <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.WalletsViewModel.WalletSelectedCommand"/>.</summary>
@@ -54,7 +220,15 @@
         <member name="P:ExpenseManager.UI.ViewModels.WalletsViewModel.WalletSelectedCommand">
             <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletsViewModel.WalletSelected(ExpenseManager.Services.DTOs.WalletListDto)"/>.</summary>
         </member>
+        <member name="F:ExpenseManager.UI.ViewModels.WalletsViewModel.goToAddWalletCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.WalletsViewModel.GoToAddWalletCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.WalletsViewModel.GoToAddWalletCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.WalletsViewModel.GoToAddWalletAsync"/>.</summary>
+        </member>
         <member name="T:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
             <inheritdoc/>
             <inheritdoc/>
         </member>
@@ -63,6 +237,9 @@
         </member>
         <member name="P:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.Transaction">
             <inheritdoc cref="F:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel._transaction"/>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.IsBusy">
+            <inheritdoc cref="F:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel._isBusy"/>
         </member>
         <member name="M:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.OnTransactionIdChanged(System.String)">
             <summary>Executes the logic for when <see cref="P:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.TransactionId"/> just changed.</summary>
@@ -75,6 +252,18 @@
         <member name="P:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.GoBackCommand">
             <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.GoBack"/>.</summary>
         </member>
+        <member name="F:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.editTransactionCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.EditTransactionCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.EditTransactionCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.EditTransactionAsync"/>.</summary>
+        </member>
+        <member name="F:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.deleteTransactionCommand">
+            <summary>The backing field for <see cref="P:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.DeleteTransactionCommand"/>.</summary>
+        </member>
+        <member name="P:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.DeleteTransactionCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:ExpenseManager.UI.ViewModels.TransactionDetailsViewModel.DeleteTransactionAsync"/>.</summary>
+        </member>
         <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
             <summary>
             A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
@@ -84,14 +273,35 @@
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.WalletId">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "WalletId" generated properties.</summary>
         </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Amount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Amount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Note">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Note" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsIncome">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsIncome" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedCategory">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedCategory" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedType">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedType" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TransactionId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TransactionId" generated properties.</summary>
+        </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Wallet">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Wallet" generated properties.</summary>
         </member>
-        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Transactions">
-            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Transactions" generated properties.</summary>
-        </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedTransaction">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedTransaction" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsBusy" generated properties.</summary>
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Wallets">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Wallets" generated properties.</summary>
@@ -99,8 +309,11 @@
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedWallet">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedWallet" generated properties.</summary>
         </member>
-        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TransactionId">
-            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TransactionId" generated properties.</summary>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SearchQuery">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SearchQuery" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedSort">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedSort" generated properties.</summary>
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Transaction">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Transaction" generated properties.</summary>
@@ -114,14 +327,35 @@
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.WalletId">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "WalletId" generated properties.</summary>
         </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Amount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Amount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Note">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Note" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsIncome">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsIncome" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedCategory">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedCategory" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedType">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedType" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TransactionId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TransactionId" generated properties.</summary>
+        </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Wallet">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Wallet" generated properties.</summary>
         </member>
-        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Transactions">
-            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Transactions" generated properties.</summary>
-        </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedTransaction">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedTransaction" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsBusy" generated properties.</summary>
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Wallets">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Wallets" generated properties.</summary>
@@ -129,8 +363,11 @@
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedWallet">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedWallet" generated properties.</summary>
         </member>
-        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TransactionId">
-            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TransactionId" generated properties.</summary>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SearchQuery">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SearchQuery" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedSort">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedSort" generated properties.</summary>
         </member>
         <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Transaction">
             <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Transaction" generated properties.</summary>

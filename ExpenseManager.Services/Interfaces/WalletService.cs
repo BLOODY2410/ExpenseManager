@@ -1,9 +1,10 @@
 using System.Collections.Generic;
 using System;
 using System.Linq;
+using System.Threading.Tasks;
 using ExpenseManager.Services.DTOs;
 using ExpenseManager.Services.Interfaces;
-using ExpenseManager.Services.Repositories;
+using ExpenseManager.Storage.Repositories;
 
 namespace ExpenseManager.Services.Implementations
 {
@@ -16,44 +17,76 @@ namespace ExpenseManager.Services.Implementations
             _repository = repository;
         }
 
-        public IReadOnlyList<WalletListDto> GetWallets()
+        public async Task<IReadOnlyList<WalletListDto>> GetWalletsAsync()
         {
-            var wallets = _repository.GetAllWallets();
-            return wallets.Select(w =>
+            await Task.Delay(500); // Імітація затримки мережі/БД
+            var wallets = await _repository.GetAllWalletsAsync();
+
+            var walletDtos = new List<WalletListDto>();
+            foreach (var w in wallets)
             {
-                var txs = _repository.GetTransactionsByWalletId(w.Id);
+                var txs = await _repository.GetTransactionsByWalletGuidAsync(w.Guid);
                 var balance = txs.Sum(t => t.Amount);
-                
-                return new WalletListDto(w.Id, w.Name, w.Type.ToString(), $"{balance} ₴");
-            }).ToList();
+                walletDtos.Add(new WalletListDto(w.Guid, w.Name, $"{balance:N2} ₴", w.Type.ToString()));
+            }
+            return walletDtos;
         }
 
-        public WalletDetailsDto? GetWalletDetails(Guid walletId)
+        public async Task<WalletDetailsDto?> GetWalletDetailsAsync(Guid walletGuid)
         {
-            var wallet = _repository.GetWalletById(walletId);
+            await Task.Delay(500); // Імітація затримки мережі/БД
+            var wallet = await _repository.GetWalletByGuidAsync(walletGuid);
             if (wallet == null)
             {
                 return null;
             }
 
-            var transactions = _repository.GetTransactionsByWalletId(walletId)
+            var transactions = (await _repository.GetTransactionsByWalletGuidAsync(walletGuid))
                 .OrderByDescending(t => t.OccurredAt)
                 .ToList();
 
             var balance = transactions.Sum(t => t.Amount);
 
             var transactionDtos = transactions.Select(t => new TransactionListDto(
-                t.Id,
+                t.Guid,
                 t.Category.ToString(),
                 t.OccurredAt.ToString("dd.MM.yyyy HH:mm"),
                 t.Amount > 0 ? $"+{t.Amount:N2} ₴" : $"{t.Amount:N2} ₴",
                 t.Amount > 0
             )).ToList();
 
-            return new WalletDetailsDto(wallet.Id, wallet.Name, $"Тип: {wallet.Type}",
+            return new WalletDetailsDto(wallet.Guid, wallet.Name, $"Тип: {wallet.Type}",
                 $"Баланс: {balance:N2} ₴", $"Створено: {wallet.CreatedAt:dd.MM.yyyy}",
                 transactions.Count,
                 transactionDtos);
+        }
+
+        public async Task AddWalletAsync(string name, string typeString)
+        {
+            var wallet = new ExpenseManager.Storage.Models.WalletData
+            {
+                Guid = Guid.NewGuid(),
+                Name = name,
+                Type = Enum.Parse<ExpenseManager.Storage.WalletType>(typeString),
+                CreatedAt = DateTime.UtcNow
+            };
+            await _repository.AddWalletAsync(wallet);
+        }
+
+        public async Task UpdateWalletAsync(Guid walletId, string name, string typeString)
+        {
+            var wallet = await _repository.GetWalletByGuidAsync(walletId);
+            if (wallet != null)
+            {
+                wallet.Name = name;
+                wallet.Type = Enum.Parse<ExpenseManager.Storage.WalletType>(typeString);
+                await _repository.UpdateWalletAsync(wallet);
+            }
+        }
+
+        public async Task DeleteWalletAsync(Guid walletId)
+        {
+            await _repository.DeleteWalletAsync(walletId);
         }
     }
 }

@@ -1,29 +1,26 @@
-﻿using System;
+﻿﻿using System;
+using SQLite;
 
-namespace ExpenseManager.Storage
+namespace ExpenseManager.Storage.Models
 {
+    [Table("transactions")]
     public class TransactionData
     {
-        public Guid Id { get; init; }
-        public Guid WalletId { get; set; } 
-        public DateTime OccurredAt { get; set; }
-        public decimal Amount { get; set; }
-        public TransactionCategory Category { get; set; }
-        public string Note { get; set; }
-        
-        public TransactionData()
-        {
-            Id = Guid.NewGuid();
-            OccurredAt = DateTime.Now;
-            Note = string.Empty;
-        }
+        [PrimaryKey, AutoIncrement]
+        public int Id { get; set; }
 
-        public TransactionData(Guid walletId, decimal amount, TransactionCategory category, string note) : this()
-        {
-            WalletId = walletId;
-            Amount = amount;
-            Category = category;
-            Note = note;
-        }
+        [Indexed, NotNull]
+        public Guid Guid { get; set; }
+
+        [Indexed, NotNull]
+        public int WalletId { get; set; } // Foreign Key to WalletData.Id
+
+        [NotNull]
+        public DateTime OccurredAt { get; set; }
+        [NotNull]
+        public decimal Amount { get; set; }
+        [NotNull]
+        public TransactionCategory Category { get; set; }
+        public string? Note { get; set; }
     }
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExpenseManager.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+ceab10b3855a37e84a03fb777d9580d309c9e475")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+891f9298a1b57aabbfda03f903bbac4872dc43bb")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExpenseManager.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExpenseManager.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

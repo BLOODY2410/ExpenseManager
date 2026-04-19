@@ -18,6 +18,9 @@ public partial class TransactionDetailsViewModel : ObservableObject
     [ObservableProperty]
     private TransactionDetailsDto? _transaction;
 
+    [ObservableProperty]
+    private bool _isBusy;
+
     public TransactionDetailsViewModel(ITransactionService transactionService)
     {
         _transactionService = transactionService;
@@ -27,7 +30,23 @@ public partial class TransactionDetailsViewModel : ObservableObject
     {
         if (Guid.TryParse(value, out var id))
         {
-            Transaction = _transactionService.GetTransactionDetails(id);
+            _ = LoadTransactionDetailsAsync(id);
+        }
+    }
+
+    private async Task LoadTransactionDetailsAsync(Guid transactionId)
+    {
+        if (IsBusy)
+            return;
+        
+        try
+        {
+            IsBusy = true;
+            Transaction = await _transactionService.GetTransactionDetailsAsync(transactionId);
+        }
+        finally
+        {
+            IsBusy = false;
         }
     }
 
@@ -35,5 +54,24 @@ public partial class TransactionDetailsViewModel : ObservableObject
     private async Task GoBack()
     {
         await Shell.Current.GoToAsync("..");
+    }
+
+    [RelayCommand]
+    private async Task EditTransactionAsync()
+    {
+        await Shell.Current.GoToAsync($"EditTransactionPage?transactionId={TransactionId}");
+    }
+
+    [RelayCommand]
+    private async Task DeleteTransactionAsync()
+    {
+        bool confirm = await Shell.Current.DisplayAlert("Підтвердження", "Ви впевнені, що хочете видалити цю транзакцію?", "Так", "Ні");
+        if (!confirm) return;
+
+        if (Guid.TryParse(TransactionId, out var id))
+        {
+            await _transactionService.DeleteTransactionAsync(id);
+            await Shell.Current.GoToAsync("..");
+        }
     }
 }

@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Logging;
-using ExpenseManager.Services;
-using ExpenseManager.Services.Repositories;
+using ExpenseManager.Storage.Database;
+using ExpenseManager.Storage.Repositories;
 using ExpenseManager.Services.Interfaces; // Додай свої using для інтерфейсів, якщо вони в інших папках
 using ExpenseManager.UI.Pages;
 using ExpenseManager.UI.ViewModels;
@@ -25,10 +25,10 @@ public static class MauiProgram
 #if DEBUG 
             builder.Logging.AddDebug();
 #endif
-
-           // Реєстрація сервісів для роботи з даними
-            builder.Services.AddSingleton<ExpenseManager.Services.IStorageService, ExpenseManager.Services.StorageService>();
-            builder.Services.AddSingleton<ExpenseManager.Services.Repositories.IExpenseRepository, ExpenseManager.Services.Repositories.ExpenseRepository>();
+            
+            // Реєстрація сховища та репозиторію
+            builder.Services.AddSingleton<DatabaseContext>();
+            builder.Services.AddSingleton<IExpenseRepository, ExpenseRepository>();
             builder.Services.AddSingleton<ExpenseManager.Services.Interfaces.ITransactionService, ExpenseManager.Services.Implementations.TransactionService>();
             builder.Services.AddSingleton<ExpenseManager.Services.Interfaces.IWalletService, ExpenseManager.Services.Implementations.WalletService>();
 
@@ -36,13 +36,24 @@ public static class MauiProgram
             builder.Services.AddTransient<ExpenseManager.UI.ViewModels.WalletsViewModel>();
             builder.Services.AddTransient<ExpenseManager.UI.ViewModels.WalletDetailsViewModel>();
             builder.Services.AddTransient<ExpenseManager.UI.ViewModels.TransactionDetailsViewModel>();
+            builder.Services.AddTransient<ExpenseManager.UI.ViewModels.AddWalletViewModel>();
+            builder.Services.AddTransient<AddTransactionViewModel>();
+            builder.Services.AddTransient<EditWalletViewModel>();
+            builder.Services.AddTransient<EditTransactionViewModel>();
 
             // Реєстрація Сторінок
             builder.Services.AddTransient<ExpenseManager.UI.Pages.WalletsPage>();
             builder.Services.AddTransient<ExpenseManager.UI.Pages.WalletDetailsPage>();
             builder.Services.AddTransient<ExpenseManager.UI.Pages.TransactionDetailsPage>();
+            builder.Services.AddTransient<ExpenseManager.UI.Pages.AddWalletPage>();
+            builder.Services.AddTransient<AddTransactionPage>();
+            builder.Services.AddTransient<EditWalletPage>();
+            builder.Services.AddTransient<EditTransactionPage>();
 
-            return builder.Build();
+
+            var app = builder.Build();
+
+            return app;
         }
         catch (System.Exception ex)
         {
